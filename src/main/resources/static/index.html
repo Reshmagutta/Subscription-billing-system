@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Subscription System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Subscription Billing System</h1>
+
+<h2>Available Plans</h2>
+<button onclick="loadPlans()">Load Plans</button>
+<div id="plans"></div>
+
+<h2>Register User</h2>
+<input type="text" id="name" placeholder="Name">
+<input type="email" id="email" placeholder="Email">
+<button onclick="registerUser()">Register</button>
+
+<h2>Subscribe</h2>
+<input type="number" id="userId" placeholder="User ID">
+<input type="number" id="planId" placeholder="Plan ID">
+<button onclick="subscribe()">Subscribe</button>
+
+<h2>View Subscriptions</h2>
+<input type="number" id="viewUserId" placeholder="User ID">
+<button onclick="viewSubscriptions()">View</button>
+<div id="subscriptions"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
